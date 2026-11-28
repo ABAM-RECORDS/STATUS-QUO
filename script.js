@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: "Brisbane's Freshest Boy-Band.",
       date: 'NOV 27, 2026',
       readTime: '12 MIN READ',
-      link: 'https://cheerscharlie.substack.com/p/brisbanes-freshest-boy-band',
+      link: 'https://cheerscharlie.substack.com/p/brisbanes-freshest-boy-band?r=4oo0ok',
       excerpt: 'An interview with an Aus UDG group.',
       tag: 'JOURNALISM // MUSIC',
       image: './brisbanes-freshest-boy-band.jpg'
