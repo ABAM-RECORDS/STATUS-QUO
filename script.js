@@ -89,6 +89,16 @@ document.addEventListener('DOMContentLoaded', () => {
      ========================================================================== */
   const blogPostsData = [
     {
+      id: 'what-the-fuck-is-aus-udg',
+      title: 'What the fuck is “Aus-UDG”',
+      date: 'DEC 02, 2026',
+      readTime: '3 MIN READ',
+      link: 'https://cheerscharlie.substack.com/p/what-the-fuck-is-aus-udg',
+      excerpt: 'Tying up loose ends.',
+      tag: 'JOURNALISM // MUSIC',
+      image: './what-the-fuck-is-aus-udg.jpg'
+    },
+    {
       id: 'post-00',
       title: "Brisbane's Freshest Boy-Band.",
       date: 'NOV 27, 2026',
