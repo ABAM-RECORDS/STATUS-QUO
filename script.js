@@ -96,7 +96,8 @@ document.addEventListener('DOMContentLoaded', () => {
       link: 'https://cheerscharlie.substack.com/p/what-the-fuck-is-aus-udg',
       excerpt: 'Tying up loose ends.',
       tag: 'JOURNALISM // MUSIC',
-      image: './what-the-fuck-is-aus-udg.jpg'
+      image: './what-the-fuck-is-aus-udg.jpg',
+      paywalled: false
     },
     {
       id: 'post-00',
@@ -106,7 +107,8 @@ document.addEventListener('DOMContentLoaded', () => {
       link: 'https://cheerscharlie.substack.com/p/brisbanes-freshest-boy-band?r=4oo0ok',
       excerpt: 'An interview with an Aus UDG group.',
       tag: 'JOURNALISM // MUSIC',
-      image: './brisbanes-freshest-boy-band.jpg'
+      image: './brisbanes-freshest-boy-band.jpg',
+      paywalled: false
     },
     {
       id: 'post-01',
@@ -116,7 +118,8 @@ document.addEventListener('DOMContentLoaded', () => {
       link: 'https://cheerscharlie.substack.com/p/came-from-the-crumb',
       excerpt: 'An interview with Arry, an Australian rapper.',
       tag: 'JOURNALISM // MUSIC',
-      image: './came-from-the-crumb.jpg'
+      image: './came-from-the-crumb.jpg',
+      paywalled: false
     },
     {
       id: 'post-02',
@@ -125,7 +128,8 @@ document.addEventListener('DOMContentLoaded', () => {
       readTime: '6 MIN READ',
       link: 'https://cheerscharlie.substack.com/p/the-price-of-invulnerability',
       excerpt: 'Invulnerable, but at what cost?',
-      tag: 'PHILOSOPHY'
+      tag: 'PHILOSOPHY',
+      paywalled: true
     },
     {
       id: 'post-03',
@@ -134,7 +138,8 @@ document.addEventListener('DOMContentLoaded', () => {
       readTime: '3 MIN READ',
       link: 'https://cheerscharlie.substack.com/p/nobody-dances-anymore',
       excerpt: 'Matching your own freak, creating your own world (short and sweet).',
-      tag: 'NIGHTLIFE // ESSAY'
+      tag: 'NIGHTLIFE // ESSAY',
+      paywalled: true
     },
     {
       id: 'post-04',
@@ -144,7 +149,8 @@ document.addEventListener('DOMContentLoaded', () => {
       link: 'https://cheerscharlie.substack.com/p/a-handjobs-a-blowjob-if-you-use-enough?r=4oo0ok',
       excerpt: 'My most self-indulgent dumpster fire yet - 3 tips for rationalising this shit show. (self-help???)',
       tag: 'SATIRE // LIFE-STYLE',
-      image: './handjob-blowjob.png'
+      image: './handjob-blowjob.png',
+      paywalled: true
     },
     {
       id: 'post-05',
@@ -153,7 +159,8 @@ document.addEventListener('DOMContentLoaded', () => {
       readTime: '7 MIN READ',
       link: 'https://cheerscharlie.substack.com/p/the-lost-art-of-surfing-the-web-why',
       excerpt: 'Three ways the internet has evolved.',
-      tag: 'INTERNET CULTURE'
+      tag: 'INTERNET CULTURE',
+      paywalled: true
     }
   ];
 
@@ -352,7 +359,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const readerReadTime = document.getElementById('reader-read-time');
   const readerBody = document.getElementById('reader-body');
   const readerSubstackLink = document.getElementById('reader-substack-link');
+  const paywallBox = document.getElementById('paywall-cutoff-box');
   const paywallLinkBtn = document.getElementById('paywall-link-btn');
+  const readerPaywallBadge = document.getElementById('reader-paywall-badge');
 
   // Load posts from posts-data.js, fallback to blogPostsData
   const activePosts = (typeof SUBSTACK_POSTS !== 'undefined' && Array.isArray(SUBSTACK_POSTS) && SUBSTACK_POSTS.length > 0)
@@ -370,6 +379,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     activePosts.forEach((post, index) => {
       const isPrimary = (index === 0);
+      const isPaywalled = Boolean(post.paywalled);
       const card = document.createElement('article');
       card.className = isPrimary ? 'article-card article-card-primary' : 'article-card';
       card.setAttribute('tabindex', '0');
@@ -387,6 +397,15 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="article-meta">
               <div class="article-meta-tags">
                 ${isPrimary ? '<span class="mono-tag primary-spotlight-pill">PRIMARY DISPATCH</span>' : ''}
+                ${isPaywalled ? `
+                  <span class="mono-tag paywall-pill" title="Paid Substack dispatch">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                    <span>PAID</span>
+                  </span>
+                ` : ''}
                 <span class="mono-tag">${post.tag}</span>
               </div>
               <span class="mono-tag">${post.date}</span>
@@ -398,7 +417,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <span class="mono-tag">${post.readTime}</span>
             <div class="article-actions-row">
               <button class="btn-minimal ${isPrimary ? '' : 'sm'}" type="button">
-                <span>Read Dispatch</span>
+                <span>${isPaywalled ? 'Read Preview' : 'Read Dispatch'}</span>
               </button>
               <a href="${post.link}" target="_blank" rel="noopener noreferrer" class="btn-ghost sm" title="Open on Substack" onclick="event.stopPropagation()">
                 <span>Substack</span>
@@ -408,7 +427,7 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
       `;
 
-      // Open on-site article reader up to paywall
+      // Open on-site article reader (full dispatch if free, up to paywall if paid)
       card.addEventListener('click', () => {
         openArticle(index);
       });
@@ -438,6 +457,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (index < 0 || index >= activePosts.length) return;
 
     const post = activePosts[index];
+    const isPaywalled = Boolean(post.paywalled);
 
     // Populate Reader View
     if (readerTag) readerTag.textContent = post.tag;
@@ -445,12 +465,18 @@ document.addEventListener('DOMContentLoaded', () => {
     if (readerTitle) readerTitle.textContent = post.title;
     if (readerReadTime) readerReadTime.textContent = post.readTime;
     if (readerSubstackLink) readerSubstackLink.href = post.link;
+    if (readerPaywallBadge) {
+      readerPaywallBadge.hidden = !isPaywalled;
+    }
+    if (paywallBox) {
+      paywallBox.hidden = !isPaywalled;
+    }
     if (paywallLinkBtn) {
       paywallLinkBtn.href = post.link;
     }
 
     if (readerBody) {
-      // Injected body up to paywall cutoff
+      // Full article body (or up to paywall cutoff for paid posts)
       readerBody.innerHTML = post.body || `<p>${post.excerpt}</p>`;
     }
 

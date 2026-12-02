@@ -1,6 +1,7 @@
 const SUBSTACK_POSTS = [
     {
         "id":  "what-the-fuck-is-aus-udg",
+        "paywalled":  false,
         "title":  "What the fuck is “Aus-UDG”",
         "date":  "DEC 02, 2026",
         "readTime":  "3 MIN READ",
@@ -12,6 +13,7 @@ const SUBSTACK_POSTS = [
     },
     {
         "id":  "brisbanes-freshest-boy-band",
+        "paywalled":  false,
         "title":  "Brisbane\u0027s Freshest Boy-Band.",
         "date":  "NOV 27, 2026",
         "readTime":  "12 MIN READ",
@@ -23,6 +25,7 @@ const SUBSTACK_POSTS = [
     },
     {
         "id":  "came-from-the-crumb",
+        "paywalled":  false,
         "title":  "Came From The Crumb.",
         "date":  "NOV 20, 2026",
         "readTime":  "5 MIN READ",
@@ -34,6 +37,7 @@ const SUBSTACK_POSTS = [
     },
     {
         "id":  "the-price-of-invulnerability",
+        "paywalled":  true,
         "title":  "The Price Of Invulnerability.",
         "date":  "JUL 23, 2026",
         "readTime":  "6 MIN READ",
@@ -45,6 +49,7 @@ const SUBSTACK_POSTS = [
     },
     {
         "id":  "nobody-dances-anymore",
+        "paywalled":  true,
         "title":  "Nobody Dances Anymore.",
         "date":  "MAY 24, 2026",
         "readTime":  "3 MIN READ",
@@ -56,6 +61,7 @@ const SUBSTACK_POSTS = [
     },
     {
         "id":  "a-handjobs-a-blowjob-if-you-use-enough",
+        "paywalled":  true,
         "title":  "A Handjob’s A Blowjob, If You Use Enough Lube.",
         "date":  "MAR 06, 2026",
         "readTime":  "5 MIN READ",
@@ -67,6 +73,7 @@ const SUBSTACK_POSTS = [
     },
     {
         "id":  "the-lost-art-of-surfing-the-web-why",
+        "paywalled":  true,
         "title":  "The Lost Art Of Surfing The Web.",
         "date":  "DEC 05, 2025",
         "readTime":  "7 MIN READ",

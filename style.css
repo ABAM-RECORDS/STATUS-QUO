@@ -1379,6 +1379,28 @@ html[data-theme="light"] .toggle-thumb {
   border-radius: 2px;
 }
 
+.paywall-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border: 1px solid var(--border-primary);
+  color: var(--text-secondary);
+  padding: 2px 7px;
+  border-radius: 2px;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+}
+
+.paywall-pill svg {
+  flex-shrink: 0;
+  transform: translateY(-0.5px);
+}
+
+.paywall-pill[hidden],
+.paywall-cutoff-box[hidden] {
+  display: none !important;
+}
+
 @media (max-width: 860px) {
   .articles-grid {
     grid-template-columns: 1fr;
