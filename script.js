@@ -92,7 +92,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 'unbridled-bromance',
       title: 'Unbridled Bromance.',
       date: 'DEC 15, 2026',
-      readTime: '11 MIN READ',
+      readTime: '12 MIN READ',
       link: 'https://cheerscharlie.substack.com/p/unbridled-bromance',
       excerpt: 'An interview with Rap Collective FILLDAPARTY.',
       tag: 'JOURNALISM // MUSIC',
