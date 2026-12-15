@@ -1,5 +1,5 @@
-/* ==========================================================================
-   STATUS QUO. — MINIMAL EDITORIAL PORTFOLIO & BLOG
+﻿/* ==========================================================================
+   STATUS QUO. â€” MINIMAL EDITORIAL PORTFOLIO & BLOG
    Design System: Brutalist Minimalism, Black & White Dual Mode
    ========================================================================== */
 
@@ -161,7 +161,7 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 0.7rem;
   font-family: var(--font-mono);
   border: 1px solid var(--border-primary);
-  border-radius: 3px;
+  border-radius: 0;
   background-color: var(--bg-surface);
 }
 
@@ -282,7 +282,7 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center;
   gap: 0.4rem;
   padding: 0.45rem 0.85rem;
-  border-radius: 999px;
+  border-radius: 0;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-primary);
   font-size: 0.8rem;
@@ -304,7 +304,7 @@ h1, h2, h3, h4, h5, h6 {
   padding: 0.35rem 0.65rem;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-primary);
-  border-radius: 999px;
+  border-radius: 0;
   transition: var(--transition-smooth);
 }
 
@@ -339,7 +339,7 @@ html[data-theme="light"] .light-label {
   width: 32px;
   height: 16px;
   background-color: var(--toggle-track);
-  border-radius: 999px;
+  border-radius: 0;
   position: relative;
   padding: 2px;
 }
@@ -351,7 +351,7 @@ html[data-theme="light"] .light-label {
   width: 12px;
   height: 12px;
   background-color: var(--toggle-thumb);
-  border-radius: 50%;
+  border-radius: 0;
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -436,7 +436,7 @@ html[data-theme="light"] .toggle-thumb {
   font-size: 0.88rem;
   font-weight: 600;
   letter-spacing: 0.02em;
-  border-radius: 4px;
+  border-radius: 0;
   transition: var(--transition-smooth);
 }
 
@@ -455,7 +455,7 @@ html[data-theme="light"] .toggle-thumb {
   border: 1px solid var(--border-primary);
   font-size: 0.88rem;
   font-weight: 600;
-  border-radius: 4px;
+  border-radius: 0;
   transition: var(--transition-smooth);
 }
 
@@ -566,7 +566,7 @@ html[data-theme="light"] .toggle-thumb {
 .hero-preview-frame {
   position: relative;
   border: 1px solid var(--border-primary);
-  border-radius: 6px;
+  border-radius: 0;
   overflow: hidden;
   background-color: var(--bg-surface);
 }
@@ -611,7 +611,7 @@ html[data-theme="light"] .toggle-thumb {
 .overlay-top .tag-mono {
   background: rgba(0,0,0,0.6);
   padding: 0.25rem 0.5rem;
-  border-radius: 3px;
+  border-radius: 0;
   border: 1px solid rgba(255,255,255,0.2);
   color: #ffffff;
   font-size: 0.68rem;
@@ -723,7 +723,7 @@ html[data-theme="light"] .toggle-thumb {
 .filter-btn {
   padding: 0.5rem 1rem;
   border: 1px solid var(--border-primary);
-  border-radius: 999px;
+  border-radius: 0;
   font-size: 0.82rem;
   font-weight: 500;
   color: var(--text-secondary);
@@ -763,7 +763,7 @@ html[data-theme="light"] .toggle-thumb {
   position: relative;
   background-color: transparent;
   border: none;
-  border-radius: 4px;
+  border-radius: 0;
   overflow: hidden;
   cursor: pointer;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
@@ -813,7 +813,7 @@ html[data-theme="light"] .toggle-thumb {
   color: #ffffff;
   font-family: var(--font-mono);
   font-size: 0.65rem;
-  border-radius: 3px;
+  border-radius: 0;
   letter-spacing: 0.05em;
   border: 1px solid rgba(255, 255, 255, 0.15);
   display: flex;
@@ -829,7 +829,7 @@ html[data-theme="light"] .toggle-thumb {
   height: 28px;
   background: rgba(0, 0, 0, 0.75);
   color: #ffffff;
-  border-radius: 50%;
+  border-radius: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -960,7 +960,7 @@ html[data-theme="light"] .toggle-thumb {
   font-size: 1.4rem;
   padding: 0.4rem 0.8rem;
   border: 1px solid var(--border-primary);
-  border-radius: 4px;
+  border-radius: 0;
   background-color: var(--bg-surface);
   color: var(--text-primary);
   transition: var(--transition-smooth);
@@ -993,7 +993,7 @@ html[data-theme="light"] .toggle-thumb {
   max-width: 100%;
   max-height: 70vh;
   object-fit: contain;
-  border-radius: 4px;
+  border-radius: 0;
   border: 1px solid var(--border-primary);
 }
 
@@ -1003,7 +1003,7 @@ html[data-theme="light"] .toggle-thumb {
   transform: translateY(-50%);
   width: 48px;
   height: 48px;
-  border-radius: 50%;
+  border-radius: 0;
   border: 1px solid var(--border-primary);
   background-color: var(--bg-surface);
   color: var(--text-primary);
@@ -1069,7 +1069,7 @@ html[data-theme="light"] .toggle-thumb {
   width: 100%;
   aspect-ratio: 16 / 9;
   background-color: #000000;
-  border-radius: 4px;
+  border-radius: 0;
   overflow: hidden;
   box-shadow: var(--card-shadow);
 }
@@ -1117,7 +1117,7 @@ html[data-theme="light"] .toggle-thumb {
   padding: 0.85rem 1.4rem;
   background-color: rgba(10, 10, 10, 0.85);
   color: #ffffff;
-  border-radius: 999px;
+  border-radius: 0;
   font-family: var(--font-heading);
   font-size: 0.9rem;
   font-weight: 600;
@@ -1194,7 +1194,7 @@ html[data-theme="light"] .toggle-thumb {
 .pub-logo-img {
   width: 52px;
   height: 52px;
-  border-radius: 6px;
+  border-radius: 0;
   object-fit: cover;
   border: 1px solid var(--border-primary);
 }
@@ -1239,7 +1239,7 @@ html[data-theme="light"] .toggle-thumb {
   display: flex;
   background-color: var(--bg-primary);
   border: 1px solid var(--border-primary);
-  border-radius: 4px;
+  border-radius: 0;
   overflow: hidden;
   transition: border-color 0.2s ease;
 }
@@ -1377,7 +1377,7 @@ html[data-theme="light"] .toggle-thumb {
   font-weight: 700;
   letter-spacing: 0.08em;
   padding: 2px 7px;
-  border-radius: 2px;
+  border-radius: 0;
 }
 
 .paywall-pill {
@@ -1387,7 +1387,7 @@ html[data-theme="light"] .toggle-thumb {
   border: 1px solid var(--border-primary);
   color: var(--text-secondary);
   padding: 2px 7px;
-  border-radius: 2px;
+  border-radius: 0;
   letter-spacing: 0.06em;
   line-height: 1.2;
 }
@@ -1427,7 +1427,7 @@ html[data-theme="light"] .toggle-thumb {
   width: 100%;
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  border-radius: 4px;
+  border-radius: 0;
   margin-bottom: 1.25rem;
   background-color: var(--bg-secondary);
   border: none;
@@ -1520,7 +1520,7 @@ html[data-theme="light"] .toggle-thumb {
 .portrait-wrap {
   position: relative;
   aspect-ratio: 1 / 1;
-  border-radius: 4px;
+  border-radius: 0;
   overflow: hidden;
   border: none;
   background-color: var(--bg-surface);
@@ -1611,7 +1611,7 @@ html[data-theme="light"] .toggle-thumb {
 }
 
 .about-experience-list li::before {
-  content: "—";
+  content: "â€”";
   position: absolute;
   left: 0;
   color: var(--text-muted);
@@ -1705,7 +1705,7 @@ html[data-theme="light"] .toggle-thumb {
 .copy-btn {
   padding: 0.25rem 0.55rem;
   border: 1px solid var(--border-primary);
-  border-radius: 3px;
+  border-radius: 0;
   background-color: var(--bg-surface);
   font-family: var(--font-mono);
   font-size: 0.68rem;
@@ -1923,7 +1923,7 @@ html[data-theme="light"] .toggle-thumb {
 .clean-media-card {
   padding: 0;
   border: none;
-  border-radius: 4px;
+  border-radius: 0;
   overflow: hidden;
   background-color: #000000;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
@@ -1962,7 +1962,7 @@ html[data-theme="light"] .toggle-thumb {
   padding: 2rem;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-primary);
-  border-radius: 6px;
+  border-radius: 0;
   transition: var(--transition-smooth);
 }
 
@@ -2064,7 +2064,7 @@ html[data-theme="light"] .toggle-thumb {
   transform: translate(-50%, -50%);
   width: 52px;
   height: 52px;
-  border-radius: 50%;
+  border-radius: 0;
   background: rgba(0, 0, 0, 0.72);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -2089,7 +2089,7 @@ html[data-theme="light"] .toggle-thumb {
 
 .yt-player-frame {
   border: 1px solid var(--border-primary);
-  border-radius: 6px;
+  border-radius: 0;
   background-color: #000000;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
   display: block;
@@ -2144,7 +2144,7 @@ html[data-theme="light"] .toggle-thumb {
   color: var(--text-primary);
   padding: 0.5rem 0.9rem;
   border: 1px solid var(--border-primary);
-  border-radius: 4px;
+  border-radius: 0;
   background-color: var(--bg-surface);
   transition: var(--transition-smooth);
 }
@@ -2236,12 +2236,12 @@ html[data-theme="light"] .toggle-thumb {
 
 .article-content-prose blockquote {
   border-left: 3px solid var(--accent-solid);
-  padding: 0.85rem 1.5rem;
+  padding: 0.25rem 0 0.25rem 1.25rem;
   margin: 2rem 0;
   font-style: italic;
-  background-color: var(--bg-surface);
+  background-color: transparent;
   color: var(--text-primary);
-  border-radius: 0 4px 4px 0;
+  border-radius: 0;
 }
 
 .article-content-prose blockquote p:last-child {
@@ -2258,7 +2258,7 @@ html[data-theme="light"] .toggle-thumb {
 .article-content-prose img {
   max-width: 100%;
   height: auto;
-  border-radius: 4px;
+  border-radius: 0;
   border: none;
   margin: 0 auto;
   display: block;
@@ -2274,7 +2274,7 @@ html[data-theme="light"] .toggle-thumb {
   width: 100%;
   aspect-ratio: 16 / 9;
   height: auto;
-  border-radius: 4px;
+  border-radius: 0;
   border: 1px solid var(--border-primary);
   margin: 2rem auto;
   display: block;
@@ -2384,7 +2384,7 @@ html[data-theme="light"] .toggle-thumb {
   justify-content: center;
   width: 52px;
   height: 52px;
-  border-radius: 50%;
+  border-radius: 0;
   background-color: var(--bg-secondary);
   border: 1px solid var(--border-primary);
   color: var(--text-primary);
@@ -2445,7 +2445,7 @@ html[data-theme="light"] .toggle-thumb {
   width: 170px;
   height: 170px;
   object-fit: cover;
-  border-radius: 4px;
+  border-radius: 0;
   border: none;
   display: block;
 }
@@ -2592,7 +2592,7 @@ html[data-theme="light"] .toggle-thumb {
   height: auto;
   display: block;
   margin: 0 !important;
-  border-radius: 4px;
+  border-radius: 0;
 }
 
 .zine-hero-copy {
@@ -2651,7 +2651,7 @@ html[data-theme="light"] .toggle-thumb {
   background-color: var(--bg-surface);
   color: var(--text-primary);
   border: none;
-  border-radius: 4px;
+  border-radius: 0;
   padding: 0.45rem 0.8rem;
   font-family: var(--font-mono);
   font-size: 0.78rem;
@@ -2720,7 +2720,7 @@ html[data-theme="light"] .toggle-thumb {
   height: auto;
   display: block;
   margin: 0 !important;
-  border-radius: 4px;
+  border-radius: 0;
 }
 
 .zine-media figcaption {
@@ -2740,7 +2740,7 @@ html[data-theme="light"] .toggle-thumb {
   height: auto;
   display: block;
   margin: 0 !important;
-  border-radius: 4px;
+  border-radius: 0;
 }
 
 .zine-spread figcaption {
@@ -2767,9 +2767,10 @@ html[data-theme="light"] .toggle-thumb {
 
 .zine-pullquote {
   margin: 1.5rem 0;
-  padding: 1rem 1.25rem;
-  background-color: var(--bg-surface);
-  border-radius: 4px;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  background-color: transparent;
+  border-left: 2px solid var(--border-highlight);
+  border-radius: 0;
   font-size: 1rem;
   line-height: 1.65;
   color: var(--text-primary);
@@ -2804,9 +2805,10 @@ html[data-theme="light"] .toggle-thumb {
 }
 
 .editorial-cast-item {
-  background-color: var(--bg-surface);
+  background-color: transparent;
+  border: 1px solid var(--border-primary);
   padding: 0.55rem 0.9rem;
-  border-radius: 4px;
+  border-radius: 0;
   font-size: 0.85rem;
   color: var(--text-primary);
 }
@@ -2850,9 +2852,10 @@ html[data-theme="light"] .toggle-thumb {
 }
 
 .editorial-quote-card {
-  background-color: var(--bg-surface);
-  padding: 1.35rem 1.4rem;
-  border-radius: 4px;
+  background-color: transparent;
+  border-top: 1px solid var(--border-primary);
+  padding: 1.1rem 0 0;
+  border-radius: 0;
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
