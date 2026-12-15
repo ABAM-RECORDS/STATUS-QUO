@@ -2233,12 +2233,22 @@ html[data-theme="light"] .toggle-thumb {
   border-radius: 0 4px 4px 0;
 }
 
-.article-content-prose img,
+.article-content-prose blockquote p:last-child {
+  margin-bottom: 0;
+}
+
 .article-content-prose picture {
+  max-width: 100%;
+  margin: 0 auto;
+  display: block;
+  border: none;
+}
+
+.article-content-prose img {
   max-width: 100%;
   height: auto;
   border-radius: 4px;
-  border: 1px solid var(--border-primary);
+  border: none;
   margin: 0 auto;
   display: block;
 }
