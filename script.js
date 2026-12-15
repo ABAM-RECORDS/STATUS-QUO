@@ -89,6 +89,17 @@ document.addEventListener('DOMContentLoaded', () => {
      ========================================================================== */
   const blogPostsData = [
     {
+      id: 'unbridled-bromance',
+      title: 'Unbridled Bromance.',
+      date: 'DEC 15, 2026',
+      readTime: '11 MIN READ',
+      link: 'https://cheerscharlie.substack.com/p/unbridled-bromance',
+      excerpt: 'An interview with Rap Collective FILLDAPARTY.',
+      tag: 'JOURNALISM // MUSIC',
+      image: './unbridled-bromance.jpg',
+      paywalled: false
+    },
+    {
       id: 'what-the-fuck-is-aus-udg',
       title: 'What the fuck is “Aus-UDG”',
       date: 'DEC 02, 2026',
