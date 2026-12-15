@@ -2835,6 +2835,12 @@ html[data-theme="light"] .toggle-thumb {
   object-fit: cover;
 }
 
+.zine-media-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
 .editorial-qa-block {
   margin: 2.75rem 0;
 }
