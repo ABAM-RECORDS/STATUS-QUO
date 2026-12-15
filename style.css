@@ -2174,8 +2174,17 @@ html[data-theme="light"] .toggle-thumb {
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.02em;
-  margin: 0.75rem 0 1.25rem;
+  margin: 0.75rem 0 0.75rem;
   color: var(--text-primary);
+}
+
+.reader-subtitle {
+  font-family: var(--font-subheading);
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  margin: 0 0 1.25rem;
 }
 
 .reader-byline {

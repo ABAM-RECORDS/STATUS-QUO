@@ -367,6 +367,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const readerTag = document.getElementById('reader-tag');
   const readerDate = document.getElementById('reader-date');
   const readerTitle = document.getElementById('reader-title');
+  const readerSubtitle = document.getElementById('reader-subtitle');
   const readerReadTime = document.getElementById('reader-read-time');
   const readerBody = document.getElementById('reader-body');
   const readerSubstackLink = document.getElementById('reader-substack-link');
@@ -474,6 +475,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (readerTag) readerTag.textContent = post.tag;
     if (readerDate) readerDate.textContent = post.date;
     if (readerTitle) readerTitle.textContent = post.title;
+    if (readerSubtitle) {
+      readerSubtitle.textContent = post.excerpt || '';
+      readerSubtitle.hidden = !post.excerpt;
+    }
     if (readerReadTime) readerReadTime.textContent = post.readTime;
     if (readerSubstackLink) readerSubstackLink.href = post.link;
     if (readerPaywallBadge) {
