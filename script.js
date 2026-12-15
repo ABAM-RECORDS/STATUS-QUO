@@ -384,13 +384,17 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!articlesFeed) return;
     articlesFeed.innerHTML = '';
 
+    const visiblePosts = activePosts
+      .map((post, index) => ({ post, index }))
+      .filter(({ post }) => !post.hidden);
+
     const countEl = document.getElementById('article-count');
     if (countEl) {
-      countEl.textContent = `${activePosts.length} ESSAYS`;
+      countEl.textContent = `${visiblePosts.length} ESSAYS`;
     }
 
-    activePosts.forEach((post, index) => {
-      const isPrimary = (index === 0);
+    visiblePosts.forEach(({ post, index }, visibleIndex) => {
+      const isPrimary = (visibleIndex === 0);
       const isPaywalled = Boolean(post.paywalled);
       const card = document.createElement('article');
       card.className = isPrimary ? 'article-card article-card-primary' : 'article-card';
@@ -480,7 +484,15 @@ document.addEventListener('DOMContentLoaded', () => {
       readerSubtitle.hidden = !post.excerpt;
     }
     if (readerReadTime) readerReadTime.textContent = post.readTime;
-    if (readerSubstackLink) readerSubstackLink.href = post.link;
+    if (readerSubstackLink) {
+      if (post.link) {
+        readerSubstackLink.href = post.link;
+        readerSubstackLink.hidden = false;
+      } else {
+        readerSubstackLink.removeAttribute('href');
+        readerSubstackLink.hidden = true;
+      }
+    }
     if (readerPaywallBadge) {
       readerPaywallBadge.hidden = !isPaywalled;
     }
