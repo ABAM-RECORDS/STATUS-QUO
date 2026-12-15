@@ -2830,6 +2830,11 @@ html[data-theme="light"] .toggle-thumb {
   margin: 1.75rem 0;
 }
 
+.editorial-grid-2 .zine-media img {
+  aspect-ratio: var(--grid-aspect, auto);
+  object-fit: cover;
+}
+
 .editorial-qa-block {
   margin: 2.75rem 0;
 }
