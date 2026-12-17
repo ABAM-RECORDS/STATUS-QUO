@@ -322,8 +322,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const heroVideoWrap = document.getElementById('landing-hero-video-wrap');
   if (heroVideoWrap && window.location.protocol === 'file:') {
     heroVideoWrap.innerHTML = `
-      <a href="https://youtu.be/Ctrw0wUWZzY" target="_blank" rel="noopener noreferrer" class="landing-hero-video-fallback" aria-label="Watch Brisbane's Freshest Boy-Band - Based N' Beautiful Interview on YouTube">
-        <img src="https://i.ytimg.com/vi/Ctrw0wUWZzY/maxresdefault.jpg" alt="Brisbane's Freshest Boy-Band - Based N' Beautiful Interview" onerror="this.src='https://i.ytimg.com/vi/Ctrw0wUWZzY/hqdefault.jpg'">
+      <a href="https://youtu.be/W0elCmlTeW4" target="_blank" rel="noopener noreferrer" class="landing-hero-video-fallback" aria-label="Watch Unbridled Bromance - An Interview with FillDaParty on YouTube">
+        <img src="https://i.ytimg.com/vi/W0elCmlTeW4/maxresdefault.jpg" alt="Unbridled Bromance - An Interview with FillDaParty" onerror="this.src='https://i.ytimg.com/vi/W0elCmlTeW4/hqdefault.jpg'">
         <span class="landing-hero-play-btn">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M8 5v14l11-7z"/>
