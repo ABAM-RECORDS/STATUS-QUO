@@ -454,9 +454,6 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="article-footer">
             <span class="mono-tag">${post.readTime}</span>
             <div class="article-actions-row">
-              <button class="btn-minimal ${isPrimary ? '' : 'sm'}" type="button">
-                <span>${isPaywalled ? 'Read Preview' : 'Read Dispatch'}</span>
-              </button>
               <a href="${post.link}" target="_blank" rel="noopener noreferrer" class="btn-ghost sm" title="Open on Substack" onclick="event.stopPropagation()">
                 <span>Substack</span>
               </a>
