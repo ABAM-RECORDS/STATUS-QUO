@@ -1611,7 +1611,7 @@ html[data-theme="light"] .toggle-thumb {
 }
 
 .about-experience-list li::before {
-  content: "â€”";
+  content: "\2022";
   position: absolute;
   left: 0;
   color: var(--text-muted);
