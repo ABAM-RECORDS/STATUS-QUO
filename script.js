@@ -380,13 +380,35 @@ document.addEventListener('DOMContentLoaded', () => {
     ? SUBSTACK_POSTS 
     : blogPostsData;
 
+  let activeCategory = 'all';
+  const categoryButtons = document.querySelectorAll('.category-filter-btn');
+
+  function matchesCategory(post, category) {
+    if (category === 'all') return true;
+    const isMusic = String(post.tag || '').toUpperCase().includes('MUSIC');
+    return category === 'music' ? isMusic : !isMusic;
+  }
+
+  categoryButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const selected = btn.dataset.category;
+      activeCategory = (activeCategory === selected) ? 'all' : selected;
+      categoryButtons.forEach((b) => {
+        const active = (b.dataset.category === activeCategory);
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      renderArticles();
+    });
+  });
+
   function renderArticles() {
     if (!articlesFeed) return;
     articlesFeed.innerHTML = '';
 
     const visiblePosts = activePosts
       .map((post, index) => ({ post, index }))
-      .filter(({ post }) => !post.hidden);
+      .filter(({ post }) => !post.hidden && matchesCategory(post, activeCategory));
 
     const countEl = document.getElementById('article-count');
     if (countEl) {
